@@ -1,8 +1,8 @@
 package meldexun.renderlib.util;
 
-import static it.unimi.dsi.fastutil.HashCommon.arraySize;
+import static repack.fastutil.HashCommon.arraySize;
 
-import it.unimi.dsi.fastutil.objects.Object2IntOpenHashMap;
+import repack.fastutil.objects.Object2IntOpenHashMap;
 
 @SuppressWarnings("serial")
 class FunctionalObject2IntMap<K> extends Object2IntOpenHashMap<K> {
@@ -22,7 +22,7 @@ class FunctionalObject2IntMap<K> extends Object2IntOpenHashMap<K> {
 		final K[] key = this.key;
 		int pos;
 		// The starting point.
-		if (((curr = key[pos = (it.unimi.dsi.fastutil.HashCommon.mix((k).hashCode())) & mask]) == null)) return -(pos + 1);
+		if (((curr = key[pos = (repack.fastutil.HashCommon.mix((k).hashCode())) & mask]) == null)) return -(pos + 1);
 		if (((k).equals(curr))) return pos;
 		// There's always an unused entry.
 		while (true) {

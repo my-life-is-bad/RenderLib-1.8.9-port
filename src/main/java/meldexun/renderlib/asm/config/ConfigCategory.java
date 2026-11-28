@@ -3,7 +3,7 @@ package meldexun.renderlib.asm.config;
 import java.lang.reflect.Field;
 import java.util.Map;
 
-import it.unimi.dsi.fastutil.objects.Object2ObjectOpenHashMap;
+import repack.fastutil.objects.Object2ObjectOpenHashMap;
 
 class ConfigCategory extends ConfigEntry {
 

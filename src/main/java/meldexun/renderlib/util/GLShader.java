@@ -7,12 +7,12 @@ import java.util.function.ToIntFunction;
 import org.lwjgl.opengl.GL11;
 import org.lwjgl.opengl.GL20;
 
-import it.unimi.dsi.fastutil.ints.Int2ObjectMap;
-import it.unimi.dsi.fastutil.ints.Int2ObjectOpenHashMap;
-import it.unimi.dsi.fastutil.ints.IntArrayList;
-import it.unimi.dsi.fastutil.ints.IntList;
-import it.unimi.dsi.fastutil.objects.Object2IntMap;
-import it.unimi.dsi.fastutil.objects.Object2IntOpenHashMap;
+import repack.fastutil.ints.Int2ObjectMap;
+import repack.fastutil.ints.Int2ObjectOpenHashMap;
+import repack.fastutil.ints.IntArrayList;
+import repack.fastutil.ints.IntList;
+import repack.fastutil.objects.Object2IntMap;
+import repack.fastutil.objects.Object2IntOpenHashMap;
 
 public class GLShader {
 
